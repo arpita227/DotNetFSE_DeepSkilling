@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>FiltersDemo</RootNamespace>
+    <AssemblyName>FiltersDemo</AssemblyName>
+    <!-- Enables XML doc comments so Swagger picks up <summary> tags -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.7.3" />
+
+    <!--
+      NOTE ON WebApiCompatShim:
+      Microsoft.AspNetCore.Mvc.WebApiCompatShim was introduced in early
+      ASP.NET Core 1.x to ease migration from Web API 2 (HttpResponseMessage,
+      ExceptionResult, etc.). It was dropped for .NET 5+ because all its
+      features are natively available in ASP.NET Core MVC.
+
+      In .NET 8 we use:
+        IExceptionFilter         (Microsoft.AspNetCore.Mvc.Filters)
+        ObjectResult / StatusCode (Microsoft.AspNetCore.Mvc)
+      instead of ExceptionResult from WebApiCompatShim.
+
+      If you are targeting .NET Framework 4.5 / Web API 2, the package
+      was:  Install-Package Microsoft.AspNetCore.Mvc.WebApiCompatShim
+    -->
+  </ItemGroup>
+
+</Project>

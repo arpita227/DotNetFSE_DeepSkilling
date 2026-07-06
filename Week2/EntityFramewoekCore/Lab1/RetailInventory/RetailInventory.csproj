@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>RetailInventory</RootNamespace>
+    <AssemblyName>RetailInventory</AssemblyName>
+  </PropertyGroup>
+
+  <!--
+    ══════════════════════════════════════════════════════════
+    EF Core NuGet Packages  (Lab Step 5)
+    ══════════════════════════════════════════════════════════
+    Install via CLI (run from the project directory):
+
+      dotnet add package Microsoft.EntityFrameworkCore.SqlServer
+      dotnet add package Microsoft.EntityFrameworkCore.Design
+
+    OR restore automatically when you open in Visual Studio.
+
+    • SqlServer  – database provider: translates LINQ → T-SQL
+    • Design     – enables Migrations (dotnet ef migrations add ...)
+    ══════════════════════════════════════════════════════════
+  -->
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.8" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design"    Version="8.0.8">
+      <!--
+        PrivateAssets="All" means this package is used at design-time only
+        (for running migrations) and will NOT be included in the published app.
+      -->
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+</Project>
