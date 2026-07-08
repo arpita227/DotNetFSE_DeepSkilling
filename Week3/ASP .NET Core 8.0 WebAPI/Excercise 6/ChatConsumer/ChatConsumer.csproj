@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>ChatConsumer</RootNamespace>
+    <AssemblyName>ChatConsumer</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!--
+      Confluent.Kafka – the official Apache Kafka .NET client.
+      Provides ConsumerBuilder, ProducerBuilder, ConsumerConfig, etc.
+      Install-Package Confluent.Kafka
+    -->
+    <PackageReference Include="Confluent.Kafka" Version="2.3.0" />
+  </ItemGroup>
+
+</Project>

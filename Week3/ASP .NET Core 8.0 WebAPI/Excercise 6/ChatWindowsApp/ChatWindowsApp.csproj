@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>ChatWindowsApp</RootNamespace>
+    <AssemblyName>ChatWindowsApp</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!--
+      Confluent.Kafka – Kafka .NET client used for both
+      producing (sending) and consuming (receiving) chat messages
+      within the same Windows Forms application.
+      Install-Package Confluent.Kafka
+    -->
+    <PackageReference Include="Confluent.Kafka" Version="2.3.0" />
+  </ItemGroup>
+
+</Project>
