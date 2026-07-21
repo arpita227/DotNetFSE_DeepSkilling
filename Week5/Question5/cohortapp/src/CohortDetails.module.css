@@ -1,0 +1,36 @@
+/* CohortDetails.module.css
+   CSS Module for the CohortDetails component.
+   Classes are locally scoped to the component automatically. */
+
+/* Step 6: .box class – card container for each cohort */
+.box {
+  width: 300px;
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 20px;
+  border: 1px solid black;
+  border-radius: 10px;
+  vertical-align: top;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Step 7: <dt> tag selector – font weight 500 */
+dt {
+  font-weight: 500;
+  color: #2c3e50;
+  margin-top: 6px;
+}
+
+dd {
+  margin-left: 0;
+  color: #555;
+  font-size: 0.92rem;
+  margin-bottom: 4px;
+}

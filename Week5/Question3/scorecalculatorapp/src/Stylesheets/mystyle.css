@@ -1,0 +1,59 @@
+/* =========================================
+   mystyle.css – ScoreCalculatorApp Styles
+   ========================================= */
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4f8;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 500px;
+  margin: 60px auto;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+}
+
+h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 24px;
+  font-size: 1.6rem;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #ecf0f1;
+  font-size: 1rem;
+  color: #555;
+}
+
+.info-row span:first-child {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.score-result {
+  margin-top: 24px;
+  text-align: center;
+  background-color: #3498db;
+  color: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.score-result .grade {
+  margin-top: 8px;
+  font-size: 1rem;
+  font-weight: normal;
+  opacity: 0.9;
+}
